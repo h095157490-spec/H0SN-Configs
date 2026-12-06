@@ -1,0 +1,14 @@
+{
+  "generated": "2026-12-06 10:05 UTC",
+  "sources": {
+    "https://raw.githubusercontent.com/0xRadikal/Free-v2ray-Configs/main/top100.txt": 100,
+    "https://raw.githubusercontent.com/0xRadikal/Free-v2ray-Configs/main/verified/configs.txt": 1138,
+    "https://raw.githubusercontent.com/ALIILAPRO/v2rayNG-Config/main/server.txt": 5332,
+    "https://raw.githubusercontent.com/mahdibland/V2RayAggregator/master/sub/sub_merge.txt": 4352,
+    "https://raw.githubusercontent.com/MahanKenway/Freedom-V2Ray/main/configs/mix.txt": 1691
+  },
+  "unique_links": 12190,
+  "alive_endpoints": 3169,
+  "verified_ok": 7,
+  "final_count": 200
+}
